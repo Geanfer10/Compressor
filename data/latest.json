@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-23T13:55:34.231493+00:00",
+  "gerado_em": "2026-12-02T13:25:18.773322+00:00",
   "criterio_atencao_horas": 500,
   "compressores": [
     {
@@ -26,9 +26,9 @@
       "nome": "N°3 GA-55 FF",
       "ultima_preventiva": "2026-08-27T00:00:00",
       "hrs_preventiva": 45369,
-      "hrs_atual": 45457,
-      "diferenca": 88,
-      "faltam": 3912,
+      "hrs_atual": 45466,
+      "diferenca": 97,
+      "faltam": 3903,
       "status": "ok",
       "ordem_servico": 2696
     },
@@ -36,9 +36,9 @@
       "nome": "N°4 GA-45",
       "ultima_preventiva": "2026-05-04T00:00:00",
       "hrs_preventiva": 27429,
-      "hrs_atual": 29530,
-      "diferenca": 2101,
-      "faltam": 1899,
+      "hrs_atual": 29548,
+      "diferenca": 2119,
+      "faltam": 1881,
       "status": "ok",
       "ordem_servico": 2787
     },
@@ -46,9 +46,9 @@
       "nome": "N°5 GA-55 VSD FF5",
       "ultima_preventiva": "2026-07-22T00:00:00",
       "hrs_preventiva": 25644,
-      "hrs_atual": 28332,
-      "diferenca": 2688,
-      "faltam": 1312,
+      "hrs_atual": 28546,
+      "diferenca": 2902,
+      "faltam": 1098,
       "status": "ok",
       "ordem_servico": 2914
     },
@@ -56,9 +56,9 @@
       "nome": "Nº6 GA-55 VSD FF6",
       "ultima_preventiva": "2026-08-26T00:00:00",
       "hrs_preventiva": 26217,
-      "hrs_atual": 28234,
-      "diferenca": 2017,
-      "faltam": 1983,
+      "hrs_atual": 28449,
+      "diferenca": 2232,
+      "faltam": 1768,
       "status": "ok",
       "ordem_servico": 2993
     },
@@ -66,9 +66,9 @@
       "nome": "N°7 GA-55 VSD FF7",
       "ultima_preventiva": "2026-08-27T00:00:00",
       "hrs_preventiva": 13111,
-      "hrs_atual": 15087,
-      "diferenca": 1976,
-      "faltam": 2024,
+      "hrs_atual": 15302,
+      "diferenca": 2191,
+      "faltam": 1809,
       "status": "ok",
       "ordem_servico": 2995
     }
